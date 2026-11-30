@@ -6,7 +6,7 @@ rokay@svr-sys:~$ whoami
 > I run CMD Informática and turn small-business chaos into working infrastructure
 
 rokay@svr-sys:~$ cat languages.txt
-> Portuguese · English (solid) · French (studying, aiming for Canada)
+> Portuguese · English (solid) · French (studying)
 
 rokay@svr-sys:~$ echo 
 ```
@@ -59,7 +59,7 @@ Recent client work, kept private: a management system for an insurance brokerage
 |---|---|---|
 | [vm-autoescola-automations](https://github.com/rocaster/vm-autoescola-automations) | Self-hosted stack for a driving school: Odoo CRM, WhatsApp notifications to students and daily cloud backups | Docker, Odoo 17, n8n, Evolution API, Rclone |
 | [AZ-900 Study Hub](https://github.com/rocaster/-az900-estudo) · [live](https://polite-coast-0d1f46c0f.6.azurestaticapps.net/?lang=en) | Free AZ-900 study site in Portuguese and English: 12 modules from Microsoft Learn, 105 quiz questions and a timed 40-question mock exam with a readiness score | HTML, CSS, JavaScript, Azure Static Web Apps, GitHub Actions |
-| [chemin-des-etoiles](https://github.com/rocaster/chemin-des-etoiles) · [live](https://app-ncl-simulado-d2dgdvhkcphcekhp.canadaeast-01.azurewebsites.net) | Gamified French study app for Canadian immigration (NCLC 5–7, TEF/TCF Canada practice). Also my AZ-104 hands-on lab: secrets in Key Vault read through Managed Identity, Cosmos DB, App Service | Python, Flask, Azure App Service, Cosmos DB, Key Vault, Blob Storage |
+| [chemin-des-etoiles](https://github.com/rocaster/chemin-des-etoiles) · [live](https://app-ncl-simulado-d2dgdvhkcphcekhp.canadaeast-01.azurewebsites.net) | Gamified French study app. Also my AZ-104 hands-on lab: secrets in Key Vault read through Managed Identity, Cosmos DB, App Service | Python, Flask, Azure App Service, Cosmos DB, Key Vault, Blob Storage |
 | [winpe-repair-toolkit](https://github.com/rocaster/winpe-repair-toolkit) | Bootable WinPE (PT-BR and EN) to repair Windows that will not start: UEFI boot, BCD, SFC/DISM, profile rescue and SMART | PowerShell, Windows PE |
 
 ### 📈 Stats
